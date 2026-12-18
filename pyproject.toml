@@ -64,6 +64,8 @@ Protocol = "https://doi.org/10.5281/zenodo.19101219"
 packages = ["src/heartland_synthetic"]
 
 [tool.hatch.build.targets.sdist]
+# This checkout-only test reads Next.js components and fixtures outside the sdist.
+exclude = ["/tests/test_site_exercise.py"]
 only-include = [
     "src/heartland_synthetic", "tests", "docs", "scripts",
     "README.md", "CHANGELOG.md", "LICENSE", "pyproject.toml", ".zenodo.json", ".gitignore",
