@@ -1,0 +1,56 @@
+{
+  "toolkit": "v3.5.0-rc.1",
+  "exercise_id": "SYN-01",
+  "site_code": "SIM-A",
+  "shift": "08:00-16:00 UTC",
+  "synthetic": true,
+  "notice": "Fictional roles and times for training only. Clinical review pending. No real services, contacts or records.",
+  "scenarios": ["S01", "S09", "S11", "S12"],
+  "domain": "Medication review and access",
+  "scope": "Advise on one access issue",
+  "local_owner": "Local clinician",
+  "events": [
+    {
+      "id": "sent", "time": "09:00", "event": "The message arrives while the reviewer is away.",
+      "question": "Did responsibility transfer?",
+      "answer": "No. The local clinician still owns the request. Check the agreed response window and the backup route.",
+      "consultation": "pending", "communication": "pending", "record": "online"
+    },
+    {
+      "id": "attempt", "time": "09:15", "event": "The first call goes unanswered.",
+      "question": "Can the team count this as a completed contact?",
+      "answer": "Record an attempt. Assign a local owner for the next call and escalate under the exercise policy.",
+      "consultation": "pending", "communication": "attempted", "record": "online"
+    },
+    {
+      "id": "scope", "time": "09:40", "event": "The regional service accepts one consultation.",
+      "question": "Which task moved to the partner?",
+      "answer": "The hub consultant accepted advice on one access issue. The clinic retains responsibility for the visit, tests and communication.",
+      "consultation": "accepted", "communication": "attempted", "record": "online",
+      "evidence": "Acceptance A2", "coverage_state": "P", "primary_role": "Hub consultant", "backup_role": "Hub alternate"
+    },
+    {
+      "id": "paper", "time": "10:05", "event": "The plan returns during an outage.",
+      "question": "What belongs in the paper log?",
+      "answer": "Use the exercise ID and record the plan version, receipt, read-back, due work and responsible roles. Communication remains open.",
+      "consultation": "returned", "communication": "attempted", "record": "paper"
+    },
+    {
+      "id": "recovery", "time": "10:30", "event": "The system comes back online.",
+      "question": "Can the whole transition close?",
+      "answer": "Match the paper and electronic records and resolve duplicates. A restored record does not establish contact.",
+      "consultation": "acknowledged", "communication": "attempted", "record": "reconciled"
+    },
+    {
+      "id": "contact", "time": "11:10", "event": "The second call reaches its intended recipient.",
+      "question": "What remains unresolved?",
+      "answer": "Keep the failed attempt and log confirmed communication separately. A follow-up slot still needs verification. The second absence still lacks cover.",
+      "consultation": "acknowledged", "communication": "confirmed", "record": "reconciled"
+    }
+  ],
+  "remaining": [
+    {"domain": "Follow-up", "coverage_state": "U", "review_owner": "Clinic lead"},
+    {"domain": "Staffing", "coverage_state": "G", "review_owner": "Operations lead"},
+    {"domain": "Community support", "coverage_state": "U", "review_owner": "Outreach lead"}
+  ]
+}

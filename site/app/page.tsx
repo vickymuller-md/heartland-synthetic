@@ -3,6 +3,7 @@ import { Abstract } from "@/components/landing/abstract";
 import { Evidence } from "@/components/landing/evidence";
 import { Features } from "@/components/landing/features";
 import { Hero } from "@/components/landing/hero";
+import { Handoff } from "@/components/landing/handoff";
 import { Install } from "@/components/landing/install";
 import { PUBLISHED_VERSION, SOFTWARE_ARCHIVE_DOI, RELEASE_CHECK_DATE, SYNTHETIC_BOUNDARY, SYNTHETIC_DESCRIPTION } from "@/lib/release";
 
@@ -14,6 +15,7 @@ export default function Home() {
         version={`v${PUBLISHED_VERSION}`}
         navItems={[
           { label: "Features", href: "#features" },
+          { label: "Handoff", href: "#handoff" },
           { label: "Install", href: "#install" },
         ]}
         secondaryCta={{
@@ -55,6 +57,7 @@ export default function Home() {
           </div>
         </section>
         <Abstract />
+        <Handoff />
         <Features />
         <Install />
         <Evidence />

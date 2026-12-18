@@ -24,6 +24,14 @@ scoring or exporters. The preserved benchmark remains dataset v1.0.0; its origin
 provenance cites the v0.2.1 software archive, not the later PyPI release.
 It is not renamed or regenerated when the software changes.
 
+## Rehearse a handoff
+
+The site offers [six synthetic events](site/public/exercises/syn-01.json) for the
+v3.5.0-rc.1 toolkit review. Compare the limited acceptance at 09:40 with the
+coverage exercise in the FHIR and REDCap sites. The times are fictional.
+These events are a separate teaching example, outside the Python generator,
+the frozen cohort and both export formats.
+
 ## Why this exists
 
 The package makes two modeled rural-HF domains explicit:
