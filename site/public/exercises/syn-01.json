@@ -4,7 +4,7 @@
   "site_code": "SIM-A",
   "shift": "08:00-16:00 UTC",
   "synthetic": true,
-  "notice": "Fictional roles and times for training only. Clinical review pending. No real services, contacts or records.",
+  "notice": "Fictional roles and times for training only. No real services, contacts or records.",
   "scenarios": ["S01", "S09", "S11", "S12"],
   "domain": "Medication review and access",
   "scope": "Advise on one access issue",

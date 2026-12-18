@@ -18,9 +18,9 @@ export function Colophon() {
               Protocol as a public research tool.
             </p>
             <p className="mt-6 font-editorial text-[12.5px] leading-relaxed text-stone">
-              Built by Vicky Muller Ferreira, MD. For research and
-              educational use only. No PHI. Not a medical device. Not for
-              direct patient care.
+              Built by Vicky Muller Ferreira, MD. Use synthetic data for
+              research and training. Never enter personal health information
+              or use this tool for direct patient care.
             </p>
           </div>
 

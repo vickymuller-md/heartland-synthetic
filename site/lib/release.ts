@@ -6,4 +6,4 @@ export const INSTALL_COMMAND = `pip install heartland-synthetic==${PUBLISHED_VER
 export const SYNTHETIC_DESCRIPTION =
   "Synthetic heart-failure cohorts for research and software testing, with modeled rural access, a social-support proxy, and proposed HEARTLAND point criteria.";
 export const SYNTHETIC_BOUNDARY =
-  "Synthetic research and educational use only. Do not supply real patient, personal, or health information. This software is not a de-identification system and does not authorize patient care. The HEARTLAND framework remains proposed pending validation against clinical outcomes.";
+  "Use synthetic data for research and training. Do not supply real patient, personal, or health information. This software is not a de-identification system and does not authorize patient care. The HEARTLAND framework remains proposed pending validation against clinical outcomes.";
